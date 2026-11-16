@@ -27,11 +27,18 @@
     .error{background:#fef2f2;color:#991b1b}
     a{color:#2563eb;font-weight:700;text-decoration:none}
     a:hover{text-decoration:underline}
+    [hidden]{display:none!important}
+    #brandingLogin[data-branding-pending]{position:absolute;visibility:hidden}
+    #brandingLoading{text-align:center}
+    #brandingLoading[aria-busy="true"]::before{content:"";display:block;width:24px;height:24px;margin:0 auto 12px;border:3px solid #e2e8f0;border-top-color:#64748b;border-radius:50%;animation:brandingSpin .8s linear infinite}
+    @keyframes brandingSpin{to{transform:rotate(360deg)}}
+    @media(prefers-reduced-motion:reduce){#brandingLoading::before{animation:none!important}}
     .fallback{margin-top:18px;font-size:13px}
   </style>
 </head>
 <body>
-<main>
+<div id="brandingLoading" role="status" aria-busy="true"><p>Menyiapkan tampilan login...</p><button type="button" hidden>Muat ulang</button></div>
+<main id="brandingLogin" data-branding-pending inert>
   <div class="logo" id="portalLogo" data-portal-logo aria-busy="true"></div>
   <h1>Sistem Pembimbingan Tugas Akhir</h1>
   <p>Masuk menggunakan akun Google yang terdaftar pada sistem.</p>
@@ -45,7 +52,7 @@
   <p class="fallback"><a href="../aplikasi/">Tentang aplikasi</a> · <a href="../privasi/">Kebijakan privasi</a> · <a href="../ketentuan/">Ketentuan penggunaan</a></p>
 </main>
 
-<script src="../assets/branding.js?v=20261104" defer></script>
+<script src="../assets/branding.js?v=20261117" defer></script>
 <script>
 (function () {
   'use strict';

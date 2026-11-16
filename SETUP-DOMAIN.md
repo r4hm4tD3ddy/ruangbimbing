@@ -1,5 +1,11 @@
 # ruangbimbing.my.id — situs pendukung produksi
 
+## Pemuatan login dan ikon tab
+
+Login tampil setelah pembacaan logo publik selesai. Halaman publik memakai
+URL ikon yang sama dari konfigurasi Portal. Kode Google Sign-In dipertahankan.
+
+
 ## Logo seluruh halaman informasi — 2 November 2026
 
 Pembaca logo publik dipusatkan pada `assets/branding.js`, dipakai homepage,
